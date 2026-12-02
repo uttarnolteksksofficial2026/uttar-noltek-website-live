@@ -1,0 +1,320 @@
+
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#075b4b">
+  <meta name="description" content="উত্তর নলটেক সমাজ কল্যাণ সংগঠন — মানবতার সেবায় ও সমাজ উন্নয়নে আমাদের সম্মিলিত উদ্যোগ।">
+  <title>উত্তর নলটেক সমাজ কল্যাণ সংগঠন</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:'Hind Siliguri',sans-serif;
+      background:#f5f8f7;color:#20352f;line-height:1.7
+    }
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    header{
+      background:#075b4b;color:white;
+      position:sticky;top:0;z-index:10;
+      box-shadow:0 3px 16px #0002
+    }
+    .nav{
+      min-height:76px;display:flex;align-items:center;
+      justify-content:space-between;gap:15px
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:54px;height:54px;object-fit:contain;
+      background:white;border-radius:50%;padding:4px
+    }
+    .brand h2{font-size:18px;line-height:1.3}
+    .brand small{font-size:12px;color:#d4eee5}
+    .menu{display:flex;gap:21px;align-items:center;font-size:14px}
+    .menu a:hover{color:#f5d77c}
+    .menu-btn{display:none;background:none;border:0;color:white;font-size:27px}
+    .hero{
+      padding:90px 20px;text-align:center;color:white;
+      background:linear-gradient(120deg,#064b40,#087d65,#28a17c);
+      position:relative;overflow:hidden
+    }
+    .hero:after{
+      content:"";position:absolute;width:330px;height:330px;
+      border:1px solid #ffffff25;border-radius:50%;
+      right:-100px;bottom:-190px
+    }
+    .hero .tag{
+      display:inline-block;padding:6px 18px;
+      border:1px solid #ffffff70;border-radius:30px;
+      font-size:14px;margin-bottom:18px
+    }
+    .hero h1{font-size:clamp(30px,5vw,49px);line-height:1.3}
+    .hero h2{font-size:clamp(17px,3vw,23px);font-weight:500;margin-top:14px;color:#f9e5a4}
+    .hero p{max-width:700px;margin:18px auto;color:#e8f6f0}
+    .btn{
+      display:inline-block;padding:11px 25px;border-radius:8px;
+      background:#f1ca69;color:#173d32;font-weight:700;margin:8px 5px
+    }
+    .btn.outline{background:transparent;border:1px solid white;color:white}
+    section{padding:65px 0}
+    .section-title{text-align:center;margin-bottom:35px}
+    .section-title h2{font-size:30px;color:#075b4b}
+    .section-title p{color:#71847c}
+    .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+    .about-card,.card{
+      background:white;border-radius:16px;padding:25px;
+      box-shadow:0 5px 25px #173d3210;border:1px solid #e5eeea
+    }
+    .about-card h3{color:#08745d;margin-bottom:12px;font-size:23px}
+    .about-card p{color:#5d7068}
+    .about-mark{
+      min-height:260px;border-radius:18px;
+      background:linear-gradient(145deg,#dff2e9,#b8e2d0);
+      display:flex;align-items:center;justify-content:center;
+      text-align:center;padding:30px;color:#075b4b
+    }
+    .about-mark strong{font-size:30px;display:block}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card .symbol{font-size:34px;margin-bottom:10px}
+    .card h3{color:#08745d;margin-bottom:8px}
+    .card p{color:#718078;font-size:15px}
+    .soft{background:#eaf4ef}
+    .notice{
+      background:white;border-left:4px solid #d5ad45;
+      padding:17px 20px;border-radius:8px;margin:12px 0
+    }
+    .notice strong{color:#075b4b}
+    .finance{
+      background:linear-gradient(130deg,#075b4b,#087c63);
+      color:white;border-radius:18px;padding:35px;text-align:center
+    }
+    .finance h2{font-size:27px;margin-bottom:10px}
+    .finance p{color:#e1f2eb}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .contact-item{padding:12px 0;border-bottom:1px solid #e8eeeb}
+    .contact-item strong{color:#075b4b}
+    footer{background:#063d34;color:#dcece5;padding:30px 0;text-align:center}
+    footer strong{color:#f5d77c}
+    .footer-small{font-size:13px;margin-top:8px;color:#b7d0c6}
+    @media(max-width:760px){
+      .menu-btn{display:block}
+      .menu{
+        display:none;position:absolute;top:76px;left:0;right:0;
+        background:#075b4b;padding:18px 5%;
+        flex-direction:column;align-items:flex-start;gap:13px
+      }
+      .menu.show{display:flex}
+      .about-grid,.contact-grid{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .hero{padding:65px 16px}
+      section{padding:48px 0}
+      .brand h2{font-size:15px}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand">
+      <img class="logo" src="/logo.png" alt="সংগঠনের লোগো"
+           onerror="this.style.display='none'">
+      <div>
+        <h2>উত্তর নলটেক সমাজ কল্যাণ সংগঠন</h2>
+        <small>একতাই শক্তি · Unity is Strength</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="মেনু">☰</button>
+
+    <nav class="menu" id="menu">
+      <a href="#home" onclick="closeMenu()">হোম</a>
+      <a href="#about" onclick="closeMenu()">আমাদের সম্পর্কে</a>
+      <a href="#activities" onclick="closeMenu()">কার্যক্রম</a>
+      <a href="#notices" onclick="closeMenu()">নোটিশ</a>
+      <a href="#finance" onclick="closeMenu()">আর্থিক প্রতিবেদন</a>
+      <a href="#contact" onclick="closeMenu()">যোগাযোগ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div id="home" class="hero">
+    <div class="tag">অরাজনৈতিক ও অলাভজনক স্বেচ্ছাসেবী সংগঠন</div>
+    <h1>উত্তর নলটেক সমাজ কল্যাণ সংগঠন</h1>
+    <h2>একতাই শক্তি · Unity is Strength</h2>
+    <p>
+      মানবতার সেবায় ও সমাজ উন্নয়নে আমরা অঙ্গীকারবদ্ধ।
+      একটি শিক্ষিত, মাদকমুক্ত ও মানবিক আদর্শ সমাজ গড়াই আমাদের প্রত্যয়।
+    </p>
+    <a class="btn" href="#about">সংগঠন সম্পর্কে জানুন</a>
+    <a class="btn outline" href="#contact">যোগাযোগ করুন</a>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>আমাদের সম্পর্কে</h2>
+        <p>ঐক্য, মানবতা ও সমাজকল্যাণের সম্মিলিত উদ্যোগ</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>আমাদের পরিচয়</h3>
+          <p>
+            উত্তর নলটেক সমাজ কল্যাণ সংগঠন একটি অরাজনৈতিক ও অলাভজনক
+            স্বেচ্ছাসেবী সংগঠন। উত্তর নলটেক গ্রামের যুবসমাজ ও সর্বস্তরের
+            মানুষের ঐক্যবদ্ধ প্রচেষ্টায় সমাজের কল্যাণে কাজ করাই আমাদের লক্ষ্য।
+          </p>
+          <br>
+          <h3>আমাদের অঙ্গীকার</h3>
+          <p>
+            মানবতার সেবা, সামাজিক সচেতনতা, শিক্ষার প্রসার এবং
+            একটি মাদকমুক্ত ও মানবিক সমাজ গঠনে সম্মিলিতভাবে কাজ করা।
+          </p>
+        </div>
+        <div class="about-mark">
+          <div>
+            <strong>একতাই শক্তি</strong>
+            <span>মানবতার সেবায় · সমাজের কল্যাণে</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities" class="soft">
+    <div class="container">
+      <div class="section-title">
+        <h2>আমাদের লক্ষ্য ও কার্যক্রম</h2>
+        <p>সমাজের ইতিবাচক পরিবর্তনে আমাদের প্রত্যয়</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="symbol">📚</div>
+          <h3>শিক্ষার প্রসার</h3>
+          <p>শিক্ষার গুরুত্ব সম্পর্কে সচেতনতা এবং শিক্ষামূলক উদ্যোগে সহযোগিতা।</p>
+        </div>
+        <div class="card">
+          <div class="symbol">🤝</div>
+          <h3>মানবসেবা</h3>
+          <p>সামাজিক সহযোগিতা, মানবিক সহায়তা এবং মানুষের পাশে দাঁড়ানো।</p>
+        </div>
+        <div class="card">
+          <div class="symbol">🌱</div>
+          <h3>সমাজ উন্নয়ন</h3>
+          <p>মাদকমুক্ত, পরিচ্ছন্ন, সচেতন ও মানবিক সমাজ গঠনে কাজ করা।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notices">
+    <div class="container">
+      <div class="section-title">
+        <h2>নোটিশ ও ঘোষণা</h2>
+        <p>সংগঠনের গুরুত্বপূর্ণ তথ্য</p>
+      </div>
+      <div class="notice">
+        <strong>নোটিশ বোর্ড</strong>
+        <p>সংগঠনের নতুন নোটিশ ও ঘোষণাগুলো এখানে প্রকাশ করা হবে।</p>
+      </div>
+      <div class="notice">
+        <strong>কার্যক্রমের আপডেট</strong>
+        <p>সংগঠনের কার্যক্রমের তথ্য পর্যায়ক্রমে এখানে যুক্ত করা হবে।</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="finance" class="soft">
+    <div class="container">
+      <div class="finance">
+        <h2>আর্থিক প্রতিবেদন</h2>
+        <p>
+          সংগঠনের আয়-ব্যয় ও আর্থিক প্রতিবেদন যাচাইকৃত তথ্যের ভিত্তিতে
+          এখানে প্রকাশ করা হবে।
+        </p>
+        <p style="margin-top:12px">আর্থিক তথ্য প্রকাশের প্রস্তুতি চলছে।</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>যোগাযোগ</h2>
+        <p>আমাদের সঙ্গে যোগাযোগ করুন</p>
+      </div>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>সংগঠনের ঠিকানা</h3>
+          <div class="contact-item">
+            <strong>ঠিকানা:</strong><br>
+            উত্তর নলটেক, বাঘড়া, শ্রীনগর, মুন্সীগঞ্জ
+          </div>
+          <div class="contact-item">
+            <strong>মোবাইল:</strong><br>
+            <a href="tel:+8801602267423">+8801602267423</a>
+          </div>
+          <div class="contact-item">
+            <strong>ইমেইল:</strong><br>
+            <a href="mailto:uttarnoltek.sks.official2026@gmail.com">
+              uttarnoltek.sks.official2026@gmail.com
+            </a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>আমাদের সঙ্গে যুক্ত থাকুন</h3>
+          <p>
+            সংগঠনের সদস্য, কার্যক্রম ও অন্যান্য তথ্য জানতে
+            আমাদের সঙ্গে যোগাযোগ করুন।
+          </p>
+          <br>
+          <a class="btn" href="tel:+8801602267423">ফোন করুন</a>
+          <a class="btn" href="mailto:uttarnoltek.sks.official2026@gmail.com">
+            ইমেইল করুন
+          </a>
+          <br><br>
+          <a href="https://uttar-noltek-app.vercel.app/"
+             target="_blank" rel="noopener" style="color:#08745d;font-weight:700">
+            সদস্য অ্যাপে প্রবেশ করুন →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>উত্তর নলটেক সমাজ কল্যাণ সংগঠন</strong>
+    <p>একতাই শক্তি · Unity is Strength</p>
+    <p class="footer-small">মানবতার সেবায়</p>
+    <p class="footer-small">
+      © <span id="year"></span> উত্তর নলটেক সমাজ কল্যাণ সংগঠন।
+      সর্বস্বত্ব সংরক্ষিত।
+    </p>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu(){
+    document.getElementById('menu').classList.toggle('show');
+  }
+  function closeMenu(){
+    document.getElementById('menu').classList.remove('show');
+  }
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+  </html>
+            
